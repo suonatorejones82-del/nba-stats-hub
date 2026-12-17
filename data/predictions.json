@@ -26208,8 +26208,9 @@
           "minutes": 35.6,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "1"
+          "result": "corretto",
+          "id": "1",
+          "actual": 8
         },
         {
           "game": "401937099",
@@ -26232,8 +26233,9 @@
           "minutes": 23.8,
           "matchup": 0.97,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "2"
+          "result": "corretto",
+          "id": "2",
+          "actual": 0
         },
         {
           "game": "401937101",
@@ -26256,8 +26258,9 @@
           "minutes": 30.4,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "3"
+          "result": "corretto",
+          "id": "3",
+          "actual": 0
         },
         {
           "game": "401937101",
@@ -26280,8 +26283,9 @@
           "minutes": 34.0,
           "matchup": 0.98,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "4"
+          "result": "errato",
+          "id": "4",
+          "actual": 6
         },
         {
           "game": "401937098",
@@ -26304,8 +26308,9 @@
           "minutes": 34.8,
           "matchup": 1.07,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "5"
+          "result": "corretto",
+          "id": "5",
+          "actual": 7
         },
         {
           "game": "401937098",
@@ -26328,8 +26333,9 @@
           "minutes": 31.6,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "6"
+          "result": "corretto",
+          "id": "6",
+          "actual": 0
         },
         {
           "game": "401937098",
@@ -26352,8 +26358,9 @@
           "minutes": 27.8,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "7"
+          "result": "errato",
+          "id": "7",
+          "actual": 4
         },
         {
           "game": "401937099",
@@ -26376,8 +26383,9 @@
           "minutes": 31.0,
           "matchup": 0.94,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "8"
+          "result": "corretto",
+          "id": "8",
+          "actual": 15
         },
         {
           "game": "401937100",
@@ -26400,8 +26408,9 @@
           "minutes": 27.8,
           "matchup": 0.9,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "9"
+          "result": "corretto",
+          "id": "9",
+          "actual": 1
         },
         {
           "game": "401937102",
@@ -26424,8 +26433,9 @@
           "minutes": 36.6,
           "matchup": 1.06,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "10"
+          "result": "errato",
+          "id": "10",
+          "actual": 30
         },
         {
           "game": "401937099",
@@ -26448,8 +26458,9 @@
           "minutes": 33.4,
           "matchup": 0.97,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "11"
+          "result": "corretto",
+          "id": "11",
+          "actual": 5
         },
         {
           "game": "401937101",
@@ -26472,8 +26483,9 @@
           "minutes": 33.0,
           "matchup": 0.99,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "12"
+          "result": "corretto",
+          "id": "12",
+          "actual": 17
         },
         {
           "game": "401937099",
@@ -26496,8 +26508,9 @@
           "minutes": 25.8,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "13"
+          "result": "errato",
+          "id": "13",
+          "actual": 0
         },
         {
           "game": "401937101",
@@ -26520,8 +26533,9 @@
           "minutes": 36.4,
           "matchup": 0.99,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "14"
+          "result": "errato",
+          "id": "14",
+          "actual": 23
         },
         {
           "game": "401937098",
@@ -26544,8 +26558,9 @@
           "minutes": 29.4,
           "matchup": 1.07,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "15"
+          "result": "corretto",
+          "id": "15",
+          "actual": 1
         },
         {
           "game": "401937099",
@@ -26568,8 +26583,9 @@
           "minutes": 34.4,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "16"
+          "result": "corretto",
+          "id": "16",
+          "actual": 1
         },
         {
           "game": "401937102",
@@ -26592,8 +26608,9 @@
           "minutes": 36.4,
           "matchup": 1.06,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "17"
+          "result": "corretto",
+          "id": "17",
+          "actual": 2
         },
         {
           "game": "401937101",
@@ -26616,8 +26633,9 @@
           "minutes": 26.8,
           "matchup": 1.17,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "18"
+          "result": "corretto",
+          "id": "18",
+          "actual": 2
         },
         {
           "game": "401937101",
@@ -26640,8 +26658,9 @@
           "minutes": 29.4,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "19"
+          "result": "errato",
+          "id": "19",
+          "actual": 3
         },
         {
           "game": "401937102",
@@ -26664,8 +26683,9 @@
           "minutes": 27.4,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "20"
+          "result": "corretto",
+          "id": "20",
+          "actual": 1
         },
         {
           "game": "401937100",
@@ -26688,8 +26708,9 @@
           "minutes": 29.6,
           "matchup": 0.99,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "21"
+          "result": "corretto",
+          "id": "21",
+          "actual": 1
         },
         {
           "game": "401937100",
@@ -26712,8 +26733,9 @@
           "minutes": 27.8,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "22"
+          "result": "errato",
+          "id": "22",
+          "actual": 5
         },
         {
           "game": "401937098",
@@ -26736,8 +26758,9 @@
           "minutes": 35.8,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "23"
+          "result": "corretto",
+          "id": "23",
+          "actual": 4
         },
         {
           "game": "401937100",
@@ -26760,8 +26783,9 @@
           "minutes": 22.2,
           "matchup": 1.02,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "24"
+          "result": "errato",
+          "id": "24",
+          "actual": 17
         },
         {
           "game": "401937100",
@@ -26784,8 +26808,9 @@
           "minutes": 25.4,
           "matchup": 0.9,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "25"
+          "result": "corretto",
+          "id": "25",
+          "actual": 1
         },
         {
           "game": "401937101",
@@ -26808,8 +26833,9 @@
           "minutes": 23.4,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "26"
+          "result": "corretto",
+          "id": "26",
+          "actual": 1
         },
         {
           "game": "401937101",
@@ -26832,8 +26858,9 @@
           "minutes": 36.6,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "27"
+          "result": "corretto",
+          "id": "27",
+          "actual": 10
         },
         {
           "game": "401937102",
@@ -26856,8 +26883,9 @@
           "minutes": 29.4,
           "matchup": 1.0,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "28"
+          "result": "corretto",
+          "id": "28",
+          "actual": 13
         },
         {
           "game": "401937099",
@@ -26880,8 +26908,9 @@
           "minutes": 30.4,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "29"
+          "result": "corretto",
+          "id": "29",
+          "actual": 3
         },
         {
           "game": "401937100",
@@ -26904,8 +26933,9 @@
           "minutes": 35.2,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "30"
+          "result": "corretto",
+          "id": "30",
+          "actual": 2
         },
         {
           "game": "401937100",
@@ -26928,8 +26958,9 @@
           "minutes": 23.4,
           "matchup": 0.94,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "31"
+          "result": "corretto",
+          "id": "31",
+          "actual": 5
         },
         {
           "game": "401937100",
@@ -26952,8 +26983,9 @@
           "minutes": 34.6,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "32"
+          "result": "corretto",
+          "id": "32",
+          "actual": 5
         },
         {
           "game": "401937101",
@@ -26976,8 +27008,9 @@
           "minutes": 28.2,
           "matchup": 0.99,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "33"
+          "result": "corretto",
+          "id": "33",
+          "actual": 1
         },
         {
           "game": "401937102",
@@ -27000,8 +27033,9 @@
           "minutes": 31.2,
           "matchup": 1.06,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "34"
+          "result": "errato",
+          "id": "34",
+          "actual": 3
         },
         {
           "game": "401937098",
@@ -27024,8 +27058,9 @@
           "minutes": 33.2,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "35"
+          "result": "corretto",
+          "id": "35",
+          "actual": 20
         },
         {
           "game": "401937098",
@@ -27048,8 +27083,9 @@
           "minutes": 27.8,
           "matchup": 1.07,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "36"
+          "result": "errato",
+          "id": "36",
+          "actual": 1
         },
         {
           "game": "401937102",
@@ -27072,8 +27108,9 @@
           "minutes": 37.2,
           "matchup": 1.02,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "37"
+          "result": "corretto",
+          "id": "37",
+          "actual": 6
         },
         {
           "game": "401937098",
@@ -27096,8 +27133,9 @@
           "minutes": 30.2,
           "matchup": 1.08,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "38"
+          "result": "corretto",
+          "id": "38",
+          "actual": 0
         },
         {
           "game": "401937099",
@@ -27120,8 +27158,9 @@
           "minutes": 35.4,
           "matchup": 1.12,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "39"
+          "result": "corretto",
+          "id": "39",
+          "actual": 4
         },
         {
           "game": "401937102",
@@ -27144,8 +27183,9 @@
           "minutes": 35.6,
           "matchup": 1.02,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "40"
+          "result": "errato",
+          "id": "40",
+          "actual": 26
         },
         {
           "game": "401937098",
@@ -27168,8 +27208,9 @@
           "minutes": 32.8,
           "matchup": 1.08,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "41"
+          "result": "corretto",
+          "id": "41",
+          "actual": 1
         },
         {
           "game": "401937099",
@@ -27192,8 +27233,9 @@
           "minutes": 35.8,
           "matchup": 0.94,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "42"
+          "result": "corretto",
+          "id": "42",
+          "actual": 37
         },
         {
           "game": "401937102",
@@ -27216,8 +27258,9 @@
           "minutes": 32.8,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "43"
+          "result": "errato",
+          "id": "43",
+          "actual": 2
         },
         {
           "game": "401937100",
@@ -27240,8 +27283,9 @@
           "minutes": 23.2,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "44"
+          "result": "corretto",
+          "id": "44",
+          "actual": 4
         },
         {
           "game": "401937100",
@@ -27264,8 +27308,9 @@
           "minutes": 23.6,
           "matchup": 0.9,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "45"
+          "result": "corretto",
+          "id": "45",
+          "actual": 1
         },
         {
           "game": "401937099",
@@ -27288,8 +27333,595 @@
           "minutes": 36.0,
           "matchup": 1.07,
           "availability": "da verificare",
+          "result": "corretto",
+          "id": "46",
+          "actual": 3
+        }
+      ],
+      "combinations": [],
+      "review": "Report assenze disponibile per 0 squadre; disponibilità non garantita.",
+      "status": "Analisi completata"
+    },
+    {
+      "version": 2,
+      "day": "2026-12-17",
+      "updated": "2026-12-17T20:51:50.547281+00:00",
+      "candidates": [
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "4017837",
+          "name": "Ivica Zubac",
+          "team": "IND",
+          "opponent": "POR",
+          "metric": "Triple",
+          "line": 0.5,
+          "side": "Under",
+          "score": 95,
+          "avg": 0,
+          "avg10": 0,
+          "avg5": 0,
+          "hits10": 10,
+          "hits5": 5,
+          "hits": 21,
+          "n": 21,
+          "minutes": 27.0,
+          "matchup": 0.91,
+          "availability": "da verificare",
           "result": "in attesa",
-          "id": "46"
+          "id": "1"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "3133603",
+          "name": "Kelly Oubre Jr.",
+          "team": "IND",
+          "opponent": "POR",
+          "metric": "Assist",
+          "line": 2.5,
+          "side": "Under",
+          "score": 94,
+          "avg": 1.08,
+          "avg10": 1,
+          "avg5": 1.2,
+          "hits10": 10,
+          "hits5": 5,
+          "hits": 23,
+          "n": 24,
+          "minutes": 30.0,
+          "matchup": 0.88,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "2"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "5211175",
+          "name": "Zaccharie Risacher",
+          "team": "DAL",
+          "opponent": "PHI",
+          "metric": "Assist",
+          "line": 2.5,
+          "side": "Under",
+          "score": 92,
+          "avg": 1.12,
+          "avg10": 1,
+          "avg5": 0.8,
+          "hits10": 10,
+          "hits5": 5,
+          "hits": 23,
+          "n": 25,
+          "minutes": 22.8,
+          "matchup": 1.02,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "3"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "4351851",
+          "name": "Anfernee Simons",
+          "team": "PHI",
+          "opponent": "DAL",
+          "metric": "Assist",
+          "line": 2.5,
+          "side": "Under",
+          "score": 90,
+          "avg": 1.15,
+          "avg10": 1,
+          "avg5": 1,
+          "hits10": 9,
+          "hits5": 5,
+          "hits": 25,
+          "n": 27,
+          "minutes": 23.0,
+          "matchup": 1.02,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "4"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "3064290",
+          "name": "Aaron Gordon",
+          "team": "DEN",
+          "opponent": "ATL",
+          "metric": "Triple",
+          "line": 1.5,
+          "side": "Under",
+          "score": 89,
+          "avg": 0.87,
+          "avg10": 0.6,
+          "avg5": 0.6,
+          "hits10": 10,
+          "hits5": 5,
+          "hits": 19,
+          "n": 23,
+          "minutes": 24.6,
+          "matchup": 0.95,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "5"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "3936299",
+          "name": "Jamal Murray",
+          "team": "DEN",
+          "opponent": "ATL",
+          "metric": "Punti",
+          "line": 14.5,
+          "side": "Over",
+          "score": 88,
+          "avg": 25.61,
+          "avg10": 25.5,
+          "avg5": 24.4,
+          "hits10": 9,
+          "hits5": 5,
+          "hits": 20,
+          "n": 23,
+          "minutes": 33.8,
+          "matchup": 1.0,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "6"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "4431736",
+          "name": "Toumani Camara",
+          "team": "POR",
+          "opponent": "IND",
+          "metric": "Rimbalzi",
+          "line": 3.5,
+          "side": "Over",
+          "score": 87,
+          "avg": 4.27,
+          "avg10": 5.2,
+          "avg5": 5.2,
+          "hits10": 10,
+          "hits5": 5,
+          "hits": 19,
+          "n": 26,
+          "minutes": 35.0,
+          "matchup": 1.03,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "7"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "5124612",
+          "name": "VJ Edgecombe",
+          "team": "PHI",
+          "opponent": "DAL",
+          "metric": "Triple",
+          "line": 0.5,
+          "side": "Over",
+          "score": 84,
+          "avg": 1.58,
+          "avg10": 1.5,
+          "avg5": 1.8,
+          "hits10": 9,
+          "hits5": 4,
+          "hits": 22,
+          "n": 26,
+          "minutes": 34.0,
+          "matchup": 1.03,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "8"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "4683021",
+          "name": "Deni Avdija",
+          "team": "POR",
+          "opponent": "IND",
+          "metric": "Punti",
+          "line": 29.5,
+          "side": "Under",
+          "score": 84,
+          "avg": 24.08,
+          "avg10": 24.4,
+          "avg5": 25.4,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 21,
+          "n": 24,
+          "minutes": 35.4,
+          "matchup": 1.01,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "9"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "3112335",
+          "name": "Nikola Jokic",
+          "team": "DEN",
+          "opponent": "ATL",
+          "metric": "Triple",
+          "line": 0.5,
+          "side": "Over",
+          "score": 83,
+          "avg": 1.29,
+          "avg10": 1.3,
+          "avg5": 1.2,
+          "hits10": 9,
+          "hits5": 4,
+          "hits": 20,
+          "n": 24,
+          "minutes": 34.0,
+          "matchup": 0.95,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "10"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "4431767",
+          "name": "Christian Braun",
+          "team": "DEN",
+          "opponent": "ATL",
+          "metric": "Triple",
+          "line": 0.5,
+          "side": "Over",
+          "score": 83,
+          "avg": 1.65,
+          "avg10": 1.8,
+          "avg5": 1.2,
+          "hits10": 9,
+          "hits5": 4,
+          "hits": 19,
+          "n": 23,
+          "minutes": 31.8,
+          "matchup": 0.95,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "11"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "4431680",
+          "name": "Onyeka Okongwu",
+          "team": "ATL",
+          "opponent": "DEN",
+          "metric": "Punti",
+          "line": 9.5,
+          "side": "Over",
+          "score": 83,
+          "avg": 14.28,
+          "avg10": 13.2,
+          "avg5": 16,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 20,
+          "n": 25,
+          "minutes": 29.8,
+          "matchup": 1.03,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "12"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "5149077",
+          "name": "Kingston Flemings",
+          "team": "ATL",
+          "opponent": "DEN",
+          "metric": "Assist",
+          "line": 2.5,
+          "side": "Over",
+          "score": 82,
+          "avg": 5.05,
+          "avg10": 5.8,
+          "avg5": 7.8,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 17,
+          "n": 21,
+          "minutes": 30.8,
+          "matchup": 1.1,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "13"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "1966",
+          "name": "LeBron James",
+          "team": "PHI",
+          "opponent": "DAL",
+          "metric": "Punti",
+          "line": 24.5,
+          "side": "Under",
+          "score": 82,
+          "avg": 17.52,
+          "avg10": 20.2,
+          "avg5": 18,
+          "hits10": 8,
+          "hits5": 4,
+          "hits": 19,
+          "n": 21,
+          "minutes": 33.6,
+          "matchup": 0.99,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "14"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "5041939",
+          "name": "Cooper Flagg",
+          "team": "DAL",
+          "opponent": "PHI",
+          "metric": "Rimbalzi",
+          "line": 5.5,
+          "side": "Over",
+          "score": 81,
+          "avg": 6.58,
+          "avg10": 6.6,
+          "avg5": 7.4,
+          "hits10": 9,
+          "hits5": 5,
+          "hits": 16,
+          "n": 24,
+          "minutes": 39.4,
+          "matchup": 1.04,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "15"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "5105565",
+          "name": "Donovan Clingan",
+          "team": "POR",
+          "opponent": "IND",
+          "metric": "Punti",
+          "line": 14.5,
+          "side": "Under",
+          "score": 81,
+          "avg": 11.35,
+          "avg10": 11.2,
+          "avg5": 10.8,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 20,
+          "n": 26,
+          "minutes": 28.8,
+          "matchup": 1.01,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "16"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "4683678",
+          "name": "Scoot Henderson",
+          "team": "POR",
+          "opponent": "IND",
+          "metric": "Punti",
+          "line": 19.5,
+          "side": "Under",
+          "score": 81,
+          "avg": 11.85,
+          "avg10": 15.6,
+          "avg5": 16,
+          "hits10": 8,
+          "hits5": 4,
+          "hits": 23,
+          "n": 26,
+          "minutes": 28.4,
+          "matchup": 1.01,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "17"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "4869342",
+          "name": "Dyson Daniels",
+          "team": "ATL",
+          "opponent": "DEN",
+          "metric": "Rimbalzi",
+          "line": 11.5,
+          "side": "Under",
+          "score": 81,
+          "avg": 8.28,
+          "avg10": 9.3,
+          "avg5": 9.2,
+          "hits10": 8,
+          "hits5": 4,
+          "hits": 22,
+          "n": 25,
+          "minutes": 33.4,
+          "matchup": 1.01,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "18"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "3149673",
+          "name": "Pascal Siakam",
+          "team": "IND",
+          "opponent": "POR",
+          "metric": "Punti",
+          "line": 24.5,
+          "side": "Under",
+          "score": 80,
+          "avg": 22.08,
+          "avg10": 20.7,
+          "avg5": 19.8,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 18,
+          "n": 25,
+          "minutes": 27.8,
+          "matchup": 0.98,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "19"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "2581018",
+          "name": "Kentavious Caldwell-Pope",
+          "team": "PHI",
+          "opponent": "DAL",
+          "metric": "Assist",
+          "line": 2.5,
+          "side": "Under",
+          "score": 80,
+          "avg": 1.52,
+          "avg10": 1.3,
+          "avg5": 0.8,
+          "hits10": 8,
+          "hits5": 5,
+          "hits": 20,
+          "n": 27,
+          "minutes": 27.6,
+          "matchup": 1.02,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "20"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "4395712",
+          "name": "Andrew Nembhard",
+          "team": "IND",
+          "opponent": "POR",
+          "metric": "Rimbalzi",
+          "line": 3.5,
+          "side": "Under",
+          "score": 80,
+          "avg": 2.36,
+          "avg10": 2.4,
+          "avg5": 2.6,
+          "hits10": 8,
+          "hits5": 4,
+          "hits": 19,
+          "n": 22,
+          "minutes": 31.4,
+          "matchup": 0.99,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "21"
+        },
+        {
+          "game": "401910131",
+          "start": "2026-12-18T00:00Z",
+          "player": "6442",
+          "name": "Kyrie Irving",
+          "team": "DAL",
+          "opponent": "PHI",
+          "metric": "Assist",
+          "line": 6.5,
+          "side": "Under",
+          "score": 79,
+          "avg": 4.95,
+          "avg10": 5.6,
+          "avg5": 5.6,
+          "hits10": 8,
+          "hits5": 4,
+          "hits": 17,
+          "n": 20,
+          "minutes": 30.2,
+          "matchup": 1.02,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "22"
+        },
+        {
+          "game": "401910132",
+          "start": "2026-12-18T02:00Z",
+          "player": "3138196",
+          "name": "Cameron Johnson",
+          "team": "DEN",
+          "opponent": "ATL",
+          "metric": "Punti",
+          "line": 14.5,
+          "side": "Under",
+          "score": 75,
+          "avg": 12.24,
+          "avg10": 12.4,
+          "avg5": 9.8,
+          "hits10": 7,
+          "hits5": 5,
+          "hits": 15,
+          "n": 21,
+          "minutes": 23.8,
+          "matchup": 1.0,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "23"
+        },
+        {
+          "game": "401910130",
+          "start": "2026-12-18T00:00Z",
+          "player": "5081727",
+          "name": "Sidy Cissoko",
+          "team": "POR",
+          "opponent": "IND",
+          "metric": "Punti",
+          "line": 9.5,
+          "side": "Under",
+          "score": 72,
+          "avg": 7.92,
+          "avg10": 7.7,
+          "avg5": 6,
+          "hits10": 7,
+          "hits5": 4,
+          "hits": 18,
+          "n": 26,
+          "minutes": 25.8,
+          "matchup": 1.01,
+          "availability": "da verificare",
+          "result": "in attesa",
+          "id": "24"
         }
       ],
       "combinations": [],
