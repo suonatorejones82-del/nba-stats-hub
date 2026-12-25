@@ -36628,8 +36628,9 @@
           "minutes": 23.2,
           "matchup": 1.09,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "2"
+          "result": "corretto",
+          "id": "2",
+          "actual": 0
         },
         {
           "game": "401909098",
@@ -36652,8 +36653,9 @@
           "minutes": 23.2,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "3"
+          "result": "corretto",
+          "id": "3",
+          "actual": 9
         },
         {
           "game": "401909097",
@@ -36701,8 +36703,9 @@
           "minutes": 37.0,
           "matchup": 1.03,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "5"
+          "result": "errato",
+          "id": "5",
+          "actual": 4
         },
         {
           "game": "401909098",
@@ -36725,8 +36728,9 @@
           "minutes": 34.4,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "6"
+          "result": "corretto",
+          "id": "6",
+          "actual": 0
         },
         {
           "game": "401909097",
@@ -36799,8 +36803,9 @@
           "minutes": 33.8,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "9"
+          "result": "corretto",
+          "id": "9",
+          "actual": 1
         },
         {
           "game": "401909098",
@@ -36823,8 +36828,9 @@
           "minutes": 25.8,
           "matchup": 0.92,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "10"
+          "result": "errato",
+          "id": "10",
+          "actual": 2
         },
         {
           "game": "401909098",
@@ -36847,8 +36853,9 @@
           "minutes": 33.6,
           "matchup": 1.09,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "11"
+          "result": "corretto",
+          "id": "11",
+          "actual": 2
         },
         {
           "game": "401909097",
@@ -36921,8 +36928,9 @@
           "minutes": 30.6,
           "matchup": 1.01,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "14"
+          "result": "errato",
+          "id": "14",
+          "actual": 2
         },
         {
           "game": "401909097",
@@ -36970,8 +36978,9 @@
           "minutes": 31.8,
           "matchup": 1.04,
           "availability": "da verificare",
-          "result": "in attesa",
-          "id": "16"
+          "result": "corretto",
+          "id": "16",
+          "actual": 6
         },
         {
           "game": "401909097",
